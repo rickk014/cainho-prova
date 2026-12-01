@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url(bolivia\ aura.jpeg);
+    background-size: contain;
+    background-position: auto;
+
+}
+
+footer {
+    color: aqua;
+}
+
+h1 {
+    margin: 100px;
+    text-transform: uppercase;
+    text-align: center;
+    color: red;
+    background-color: beige;
+}
+
+h2 {
+    text-transform: uppercase;
+    text-align: right;
+    color: green;
+    background-color: yellow;
+}
